@@ -98,7 +98,7 @@ programa{
 				// C - CREATE (Adicionar Itens ao Carrinho)
 				// ====================================================
 				caso 1:
-				
+          adicionar_produto()
 					pare
 
 				// ====================================================
